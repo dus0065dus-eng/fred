@@ -154,7 +154,7 @@ h2  span { color: var(--main-color) ;  }
 
 
 /*search*/
-.search { background:  url(../images/search_bg.png) no-repeat center / cover ; padding: 200px 20px ;     }
+.search { margin-bottom: 0;  background:  url(../images/search_bg.png) no-repeat center / cover ; padding: 200px 20px ;     }
 .search h2 { text-align: center; color: #fff ; margin-bottom: 30px; }
 .search .inner { max-width: 800px ; background: #FFF ; border-radius: 100px ; padding: 5px 0 ; overflow: hidden; }
 .search input { font-family: inherit ; font-size: 2rem; border: 0 ; height: 60px;  }
