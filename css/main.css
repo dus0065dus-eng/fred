@@ -6,7 +6,7 @@
 }
 
 
-body { overflow: hidden;  font-family: "pretendard" , sans-serif; font-size: 1.6rem; line-height: 1.5; color: #000; }
+body { overflow-x: hidden;  font-family: "pretendard" , sans-serif; font-size: 1.6rem; line-height: 1.5; color: #000; }
 
 .inner { max-width: 1640px; margin: 0 auto; padding: 0 20px; }
 
